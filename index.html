@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Componente de QR Code | Frontend Mentor</title>
+    <!-- Link do Google Fonts para a fonte Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Incluindo Tailwind CSS e configurando as cores personalizadas do Style Guide -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    // Definindo a família de fontes 'Outfit'
+                    fontFamily: {
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                    // Definindo as cores exatas do Style Guide (HSL convertido para uso no Tailwind)
+                    colors: {
+                        'fm-light-gray': 'hsl(212, 45%, 89%)', // Slate 300
+                        'fm-grayish-blue': 'hsl(216, 15%, 48%)', // Slate 500
+                        'fm-dark-blue': 'hsl(218, 44%, 22%)', // Slate 900
+                    },
+                    fontSize: {
+                        // Tamanho da fonte do corpo (parágrafo)
+                        'body-copy': '15px', 
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Define a fonte 'Outfit' para todo o corpo */
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: hsl(212, 45%, 89%); /* Usando o valor HSL para a cor de fundo Slate 300 */
+        }
+        /* Garantir que o conteúdo esteja sempre centralizado na tela */
+        .qr-card {
+            max-width: 320px; /* Definido um tamanho máximo próximo ao design */
+        }
+    </style>
+</head>
+
+<!-- O corpo usa a cor de fundo 'fm-light-gray' e centraliza o conteúdo -->
+<body class="min-h-screen flex items-center justify-center p-4">
+    
+    <!-- Componente principal do QR Code -->
+    <main class="qr-card bg-white rounded-2xl shadow-xl p-4">
+        
+        <!-- Área da Imagem (QR Code) -->
+        <div class="mb-6">
+            <img src="images/image-qr-code.png"
+                alt="QR Code para visitar o Frontend Mentor"
+                class="w-full h-auto rounded-xl"
+            >
+        </div>
+
+        <!-- Área de Texto -->
+        <div class="text-center px-2 pb-6">
+            <!-- Título Principal -->
+            <h1 class="text-xl font-bold text-fm-dark-blue mb-4 leading-snug">
+                Melhore suas habilidades de front-end construindo projetos
+            </h1>
+
+            <!-- Parágrafo de Descrição -->
+            <p class="text-body-copy text-fm-grayish-blue font-normal px-2">
+                Leia o QR code para visitar o Frontend Mentor e levar suas habilidades de codificação para o próximo nível
+            </p>
+        </div>
+    </main>
+
+    <!-- Atribuição/Rodapé, como é comum em desafios do Frontend Mentor -->
+    <footer class="absolute bottom-0 w-full text-center text-xs p-2 text-fm-grayish-blue">
+        Desafio de Codificação por <a class="text-blue-600 hover:text-blue-800" href="images/favicon-32x32.png" target="_blank">Frontend Mentor</a>. 
+    </footer>
+</body>
+</html>
